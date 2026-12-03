@@ -82,6 +82,7 @@ hook position and arm angle show less variation among levels, with median
 differences less than ~20 inches. 
 
 ### 4.3 Main Effects
+<img width="1229" height="804" alt="image" src="https://github.com/user-attachments/assets/e783ffc7-3b2c-469f-b4df-d88bf47a454e" />
 
 Main Effects Plots: (figures/main_effects.png)
 
@@ -105,6 +106,7 @@ These comparisons represent unadjusted means and do not
 independently establish statistical significance.
 
 ### 4.4 Interaction Effects
+<img width="1669" height="661" alt="image" src="https://github.com/user-attachments/assets/be51bca0-d931-477d-9a6f-f48b9a084d77" />
 
 Interaction Effects: (figures/interaction_effects.png)
 
@@ -175,6 +177,7 @@ further analysis.We will move forward with the main-effects model.
 ## 6. Model Validation
 
 ### 6.1 Residual Diagnostics
+<img width="1207" height="764" alt="image" src="https://github.com/user-attachments/assets/13312f74-27a8-4500-ae5e-c690730192c5" />
 
 Residual Diagnostic Plot: (figures/residual_diagnostics.png)
 
@@ -204,6 +207,7 @@ Neither test provided sufficient evidence of a
 violation of the corresponding assumption.
 
 ### 6.3 Independence
+<img width="873" height="540" alt="image" src="https://github.com/user-attachments/assets/a6ee0c74-4908-4d80-9205-37a8aa3a0681" />
 
 Residuals vs. Run Order: (figures/residuals_run_order.png)
 Statistical Assumption Test Output: (results/assumption_tests.txt)
@@ -317,6 +321,8 @@ The width of the prediction interval demonstrates
 the limitations of the model's predictive precision.
 
 ## 9. Final Targeting Experiment
+<img width="1042" height="600" alt="image" src="https://github.com/user-attachments/assets/f2fa53e2-00ae-40ab-8511-b9948c110842" />
+
 Final Targeting Results: (figures/targeting_results.png)
 
 Three launches were conducted using the selected 
