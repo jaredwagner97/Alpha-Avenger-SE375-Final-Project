@@ -73,6 +73,7 @@ on achieved distance.
 ### 4.2 Boxplots
 
 Boxplots: (figures/boxplots.png)
+<img width="905" height="604" alt="image" src="https://github.com/user-attachments/assets/854d5540-2756-493c-8748-3bbe0f5a737a" />
 
 The boxplots show varying differences in launch distance across factor levels.
 Stop angle and projectile type seem to have the largest variation among their 
