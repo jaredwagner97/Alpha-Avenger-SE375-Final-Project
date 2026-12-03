@@ -1,2 +1,8 @@
 # Alpha-Avenger-SE375-Final-Project
+<<<<<<< HEAD
 During data collection, we realized that our selected stop angle of 5 was not the setting we wanted to test. When creating our scale that we wanted to test, 5 was selected on a scale that had a maximum of 6 levels, based on the picture attached to the project. In reality, the catapult's highest setting was 5, going against our intent of getting a more middle-ground setting. Because of this, and our observations during the experiment, we adjusted the stop angle to a position of 3, giving us distances closer to our assigned target. This created an imbalance to our original fractional factorial design. Because of this, we will treat Stop Angle as a categorical variable with three levels rather than a two-level factor. Because our experimental design was unbalanced, we will use partial F-tests.
+=======
+
+During data collection, we realized that our selected stop angle of 5 was not the setting we wanted to test. When creating our scale that we wanted to test, 5 was selected on a scale that had a maximum of 6 levels, based on the picture attached to the project. In reality, the catapult's highest setting was 5, going against our intent of getting a more middle-ground setting. Because of this, and our observations during the experiment, we adjusted the stop angle to a position of 3, giving us distances closer to our assigned target. This created an imbalance to our original fractional factorial design. Because of this, we will treat Stop Angle as a categorical variable with three levels rather than a two-level factor.
+Because our experimental design was unbalanced, we will use partial F-tests.
+>>>>>>> 9d0c9bf4f21799f266ae3064a94d95f2308bf512
