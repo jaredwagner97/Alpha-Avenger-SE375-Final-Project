@@ -1,4 +1,4 @@
-# SE375 DOE Project
+# SE375 DOE Project (CODE AI GENERATED- PLEASE SEE ACKNOWLEDGEMENT FOR CHAT LOG)
 # Import and prepare experimental data
 
 library(readxl)
