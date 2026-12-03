@@ -1,0 +1,12 @@
+Single term deletions
+
+Model:
+Distance ~ Hook + Stop + Projectile + Arm
+           Df Sum of Sq    RSS    AIC F value    Pr(>F)    
+<none>                  3038.9 157.71                      
+Hook        1      29.3 3068.3 156.02  0.2510  0.620560    
+Stop        2    3318.9 6357.9 177.34 14.1978 6.797e-05 ***
+Projectile  1    1375.6 4414.5 167.66 11.7690  0.002022 ** 
+Arm         1     302.1 3341.1 158.75  2.5849  0.119965    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1

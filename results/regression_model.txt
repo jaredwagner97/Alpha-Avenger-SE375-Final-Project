@@ -1,0 +1,23 @@
+
+Call:
+lm(formula = Distance ~ Hook + Stop + Projectile + Arm, data = df)
+
+Residuals:
+    Min      1Q  Median      3Q     Max 
+-15.399  -7.801  -1.730   8.331  26.699 
+
+Coefficients:
+                 Estimate Std. Error t value Pr(>|t|)    
+(Intercept)        74.650      4.277  17.452  7.1e-16 ***
+Hook4               1.924      3.840   0.501 0.620560    
+Stop3              10.335      5.580   1.852 0.075365 .  
+Stop5             -17.880      4.245  -4.211 0.000269 ***
+ProjectileSmooth  -13.174      3.840  -3.431 0.002022 ** 
+Arm160             -6.174      3.840  -1.608 0.119965    
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+Residual standard error: 10.81 on 26 degrees of freedom
+Multiple R-squared:  0.6529,	Adjusted R-squared:  0.5862 
+F-statistic: 9.782 on 5 and 26 DF,  p-value: 2.395e-05
+

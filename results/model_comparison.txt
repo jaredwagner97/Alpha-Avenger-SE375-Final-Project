@@ -1,0 +1,8 @@
+Analysis of Variance Table
+
+Model 1: Distance ~ Hook + Stop + Projectile + Arm
+Model 2: Distance ~ Hook + Stop + Projectile + Arm + Stop:Hook + Stop:Projectile + 
+    Stop:Arm
+  Res.Df    RSS Df Sum of Sq      F Pr(>F)
+1     26 3038.9                           
+2     20 2396.8  6    642.19 0.8931 0.5186
