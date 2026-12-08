@@ -412,7 +412,7 @@ All statistical analysis was conducted in RStudio.
 
 ## 12. Project Presentation
 
-[Recorded Project Presentation](INSERT_TEAMS_VIDEO_LINK)
+[Recorded Project Presentation](https://usarmywestpoint-my.sharepoint.com/:v:/r/personal/jared_wagner_westpoint_edu/Documents/Recordings/Call%20with%20Archawski,%20and%201%20other-20261207_202831-Meeting%20Recording.mp4?d=w5d73f5b46ba14ee7af3a8ba6e6385d50&csf=1&web=1&e=jtlygT&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
 
 Acknowledgement of Assistance  
